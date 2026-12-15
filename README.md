@@ -1,0 +1,2 @@
+# Subwise
+Smart Subscription Manager
